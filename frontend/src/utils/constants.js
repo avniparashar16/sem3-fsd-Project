@@ -33,14 +33,14 @@ export const REPORT_REASONS = [
 
 // Soft campus-friendly colors & simple icons per category
 const CATEGORY_META = {
-    Books: { bg: "#eaf1f8", fg: "#0f2a4a", icon: "BK", label: "Textbook / Book" },
-    Electronics: { bg: "#e6f4f2", fg: "#0e8a7d", icon: "EL", label: "Electronics" },
-    Calculators: { bg: "#eef2f6", fg: "#1f3f66", icon: "fx", label: "Calculator" },
-    "Hostel Essentials": { bg: "#f6efe8", fg: "#8c5327", icon: "HS", label: "Hostel Item" },
-    Furniture: { bg: "#f2efe9", fg: "#5b4a3a", icon: "FN", label: "Furniture" },
-    Clothing: { bg: "#f8ecec", fg: "#8e3434", icon: "CL", label: "Clothing" },
-    Accessories: { bg: "#e8eff5", fg: "#2a4d69", icon: "AC", label: "Accessory" },
-    Other: { bg: "#f0f2f5", fg: "#4a5568", icon: "RB", label: "Resource" },
+    Books: { bg: "#edf3fb", fg: "#16325c", icon: "BK", label: "Textbook / Book" },
+    Electronics: { bg: "#e8f4ee", fg: "#1e7551", icon: "EL", label: "Electronics" },
+    Calculators: { bg: "#eef2f6", fg: "#22477d", icon: "fx", label: "Calculator" },
+    "Hostel Essentials": { bg: "#f4f1ea", fg: "#6c5233", icon: "HS", label: "Hostel Item" },
+    Furniture: { bg: "#f2f0ec", fg: "#52463a", icon: "FN", label: "Furniture" },
+    Clothing: { bg: "#f9efee", fg: "#8f3229", icon: "CL", label: "Clothing" },
+    Accessories: { bg: "#eaf0f7", fg: "#2a4a73", icon: "AC", label: "Accessory" },
+    Other: { bg: "#f0f3f7", fg: "#4a5568", icon: "RB", label: "Resource" },
 };
 
 export function getCategoryPlaceholder(category = "Other") {

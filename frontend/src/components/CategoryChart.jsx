@@ -26,13 +26,13 @@ export default function CategoryChart({ byCategory = [] }) {
             {
                 label: "Listed",
                 data: byCategory.map((row) => row.total),
-                backgroundColor: "#0f2a4a",
+                backgroundColor: "#16325c",
                 borderRadius: 4,
             },
             {
                 label: "Reused",
                 data: byCategory.map((row) => row.reused),
-                backgroundColor: "#0e8a7d",
+                backgroundColor: "#1e7551",
                 borderRadius: 4,
             },
         ],
@@ -46,6 +46,7 @@ export default function CategoryChart({ byCategory = [] }) {
                 position: "top",
                 labels: {
                     boxWidth: 12,
+                    color: "#1f2937",
                     font: { family: "Inter, Segoe UI, sans-serif", size: 12 },
                 },
             },
@@ -53,10 +54,11 @@ export default function CategoryChart({ byCategory = [] }) {
         scales: {
             y: {
                 beginAtZero: true,
-                ticks: { stepSize: 1, precision: 0 },
-                grid: { color: "#e6ecf2" },
+                ticks: { stepSize: 1, precision: 0, color: "#526071" },
+                grid: { color: "#e2e8f0" },
             },
             x: {
+                ticks: { color: "#526071" },
                 grid: { display: false },
             },
         },

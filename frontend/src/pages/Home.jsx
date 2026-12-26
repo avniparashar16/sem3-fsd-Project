@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { apiRequest } from "../api";
 import { CATEGORIES } from "../utils/constants";
 import ItemCard from "../components/ItemCard";
+import heroReuseImg from "../assets/hero-reuse.jpg";
 
 export default function Home() {
     const [stats, setStats] = useState({
@@ -45,7 +46,7 @@ export default function Home() {
                             through a simple, trackable request and handover workflow.
                         </p>
                         <div className="hero-actions">
-                            <Link to="/items" className="btn btn-teal">
+                            <Link to="/items" className="btn btn-primary">
                                 Browse Available Items
                             </Link>
                             <Link to="/add-item" className="btn hero-btn-secondary">
@@ -54,32 +55,40 @@ export default function Home() {
                         </div>
                     </div>
 
-                    <div className="hero-impact-panel">
-                        <h3>Community Reuse Impact</h3>
-                        <div className="impact-mini-grid">
-                            <div className="impact-mini-card">
-                                <div className="impact-mini-value">{stats.totalListed}</div>
-                                <div className="impact-mini-label">Total Listed</div>
-                            </div>
-                            <div className="impact-mini-card">
-                                <div className="impact-mini-value">{stats.available}</div>
-                                <div className="impact-mini-label">Available Now</div>
-                            </div>
-                            <div className="impact-mini-card">
-                                <div className="impact-mini-value">{stats.pendingRequests}</div>
-                                <div className="impact-mini-label">Pending Requests</div>
-                            </div>
-                            <div className="impact-mini-card highlight">
-                                <div className="impact-mini-value">{stats.reused}</div>
-                                <div className="impact-mini-label">Confirmed Reuses</div>
-                            </div>
+                    <figure className="hero-media">
+                        <img
+                            src={heroReuseImg}
+                            alt="The 5Rs of Zero Waste — Reuse and repair illustration showing reusable everyday items"
+                        />
+                    </figure>
+                </div>
+            </section>
+
+            <section className="impact-strip" aria-label="Community reuse statistics">
+                <div className="container">
+                    <div className="impact-strip-grid">
+                        <div className="impact-mini-card">
+                            <div className="impact-mini-value">{stats.totalListed}</div>
+                            <div className="impact-mini-label">Total Listed</div>
                         </div>
-                        <p className="impact-note">
-                            {stats.reused > 0
-                                ? `${stats.reused} item${stats.reused === 1 ? " has" : "s have"} received a second life through confirmed local handovers.`
-                                : "Every confirmed handover is counted here from live MongoDB records."}
-                        </p>
+                        <div className="impact-mini-card">
+                            <div className="impact-mini-value">{stats.available}</div>
+                            <div className="impact-mini-label">Available Now</div>
+                        </div>
+                        <div className="impact-mini-card">
+                            <div className="impact-mini-value">{stats.pendingRequests}</div>
+                            <div className="impact-mini-label">Pending Requests</div>
+                        </div>
+                        <div className="impact-mini-card highlight">
+                            <div className="impact-mini-value">{stats.reused}</div>
+                            <div className="impact-mini-label">Confirmed Reuses</div>
+                        </div>
                     </div>
+                    <p className="impact-note">
+                        {stats.reused > 0
+                            ? `${stats.reused} item${stats.reused === 1 ? " has" : "s have"} received a second life through confirmed local handovers.`
+                            : "Every confirmed handover is counted here from live MongoDB records."}
+                    </p>
                 </div>
             </section>
 
